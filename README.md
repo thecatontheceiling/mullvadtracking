@@ -1,5 +1,7 @@
 # Mullvad server tracker
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=mullvad-vpn-relays)
+
 Repository for tracking all user-facing changes to the Mullvad servers.
 
 You can subscribe to the commit feed at `https://github.com/thecatontheceiling/mullvadtracker/commits/main.atom` if you want to be notified with new changes.
