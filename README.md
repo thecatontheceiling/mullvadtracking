@@ -10,8 +10,8 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | | |
 |---|---|
-| Servers online | **535** |
-| Servers offline | **41** |
+| Servers online | **531** |
+| Servers offline | **45** |
 | Servers with status messages | **0** |
 | Total servers | 576 (13 bridge, 563 wireguard) |
 | Countries / cities / providers | 50 / 93 / 15 |
@@ -54,7 +54,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇳🇱 Netherlands | 14 | 13 | 1 | 1 |
 | 🇳🇿 New Zealand | 3 | 3 | 0 | 1 |
 | 🇳🇬 Nigeria | 2 | 2 | 0 | 1 |
-| 🇳🇴 Norway | 10 | 6 | 4 | 2 |
+| 🇳🇴 Norway | 10 | 10 | 0 | 2 |
 | 🇵🇪 Peru | 2 | 2 | 0 | 1 |
 | 🇵🇭 Philippines | 2 | 2 | 0 | 1 |
 | 🇵🇱 Poland | 8 | 8 | 0 | 1 |
@@ -71,7 +71,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇹🇭 Thailand | 2 | 2 | 0 | 1 |
 | 🇹🇷 Turkey | 2 | 2 | 0 | 1 |
 | 🇬🇧 UK | 23 | 22 | 1 | 3 |
-| 🇺🇸 USA | 224 | 207 | 17 | 23 |
+| 🇺🇸 USA | 224 | 199 | 25 | 23 |
 | 🇺🇦 Ukraine | 2 | 2 | 0 | 1 |
 
 </details>
@@ -102,6 +102,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | Detected (UTC) | Changes |
 |---|---|
+| [2026-12-17 09:58 UTC](changes/2026-12.md#2026-12-17-0958-utc) | 8 went offline, 4 went online |
 | [2026-12-16 14:30 UTC](changes/2026-12.md#2026-12-16-1430-utc) | 4 went offline, 7 went online, 14 attribute changes |
 | [2026-12-15 23:19 UTC](changes/2026-12.md#2026-12-15-2319-utc) | 1 removed, 11 went online, 18 attribute changes |
 | [2026-12-14 19:29 UTC](changes/2026-12.md#2026-12-14-1929-utc) | 2 went offline, 1 went online |
@@ -111,7 +112,6 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | [2026-12-08 14:35 UTC](changes/2026-12.md#2026-12-08-1435-utc) | 3 added, 1 removed, 1 went offline, 2 went online, 21 attribute changes |
 | [2026-12-07 13:40 UTC](changes/2026-12.md#2026-12-07-1340-utc) | 5 added, 5 went online, 1 location/provider changes |
 | [2026-12-05 12:07 UTC](changes/2026-12.md#2026-12-05-1207-utc) | 3 removed, 4 attribute changes, 1 location/provider changes |
-| [2026-12-04 04:27 UTC](changes/2026-12.md#2026-12-04-0427-utc) | 3 added, 2 attribute changes, 1 location/provider changes |
 
 Full history: [2026-12](changes/2026-12.md), [2026-11](changes/2026-11.md), [2026-10](changes/2026-10.md)
 
