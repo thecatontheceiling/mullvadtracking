@@ -10,14 +10,14 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | | |
 |---|---|
-| Servers online | **538** |
-| Servers offline | **38** |
+| Servers online | **532** |
+| Servers offline | **37** |
 | Servers with status messages | **0** |
-| Total servers | 576 (13 bridge, 563 wireguard) |
+| Total servers | 569 (12 bridge, 557 wireguard) |
 | Countries / cities / providers | 50 / 93 / 15 |
-| Ownership | 131 owned, 445 rented |
+| Ownership | 131 owned, 438 rented |
 | DAITA | 153 servers |
-| RAM-only | 576 servers |
+| RAM-only | 569 servers |
 
 <details><summary>Servers by country</summary>
 
@@ -71,7 +71,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | 🇹🇭 Thailand | 2 | 2 | 0 | 1 |
 | 🇹🇷 Turkey | 2 | 2 | 0 | 1 |
 | 🇬🇧 UK | 23 | 22 | 1 | 3 |
-| 🇺🇸 USA | 224 | 206 | 18 | 23 |
+| 🇺🇸 USA | 217 | 200 | 17 | 23 |
 | 🇺🇦 Ukraine | 2 | 2 | 0 | 1 |
 
 </details>
@@ -82,7 +82,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 |---|---:|
 | Tzulo | 127 |
 | DataPacket | 125 |
-| M247 | 102 |
+| M247 | 95 |
 | 31173 | 69 |
 | xtom | 50 |
 | Eisenia | 30 |
@@ -102,6 +102,7 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 
 | Detected (UTC) | Changes |
 |---|---|
+| [2026-12-29 11:12 UTC](changes/2026-12.md#2026-12-29-1112-utc) | 7 removed |
 | [2026-12-18 09:45 UTC](changes/2026-12.md#2026-12-18-0945-utc) | 7 went online |
 | [2026-12-17 09:58 UTC](changes/2026-12.md#2026-12-17-0958-utc) | 8 went offline, 4 went online |
 | [2026-12-16 14:30 UTC](changes/2026-12.md#2026-12-16-1430-utc) | 4 went offline, 7 went online, 14 attribute changes |
@@ -111,7 +112,6 @@ You can subscribe to the commit feed at `https://github.com/thecatontheceiling/m
 | [2026-12-10 18:25 UTC](changes/2026-12.md#2026-12-10-1825-utc) | 1 went online, 4 attribute changes |
 | [2026-12-09 16:54 UTC](changes/2026-12.md#2026-12-09-1654-utc) | 1 added, 1 went online, 7 attribute changes |
 | [2026-12-08 14:35 UTC](changes/2026-12.md#2026-12-08-1435-utc) | 3 added, 1 removed, 1 went offline, 2 went online, 21 attribute changes |
-| [2026-12-07 13:40 UTC](changes/2026-12.md#2026-12-07-1340-utc) | 5 added, 5 went online, 1 location/provider changes |
 
 Full history: [2026-12](changes/2026-12.md), [2026-11](changes/2026-11.md), [2026-10](changes/2026-10.md)
 
